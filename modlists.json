@@ -21,7 +21,7 @@
     "links": {
       "image": "https://staticdelivery.nexusmods.com/mods/1704/images/23894/23894-1578511882-321812591.jpeg",
       "readme": "https://www.nexusmods.com/skyrimspecialedition/mods/69147",
-      "download": "https://authored-files.wabbajack.org/The Northern Experience.wabbajack_22014a99-a658-42ff-a419-d4cb812e7c09",
+      "download": "https://authored-files.wabbajack.org/The Northern Experience.wabbajack_9577a1f7-a32d-41a1-99b7-489c75f68e85",
       "machineURL": "tne",
       "discordURL": "https://discord.gg/fuhsnph",
       "websiteURL": "",
@@ -33,17 +33,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "aarHrSnBlzY=",
-      "Size": 213363867,
+      "Hash": "8frmNkZsE8s=",
+      "Size": 213363854,
       "NumberOfArchives": 3819,
       "SizeOfArchives": 177538763836,
       "NumberOfInstalledFiles": 232400,
-      "SizeOfInstalledFiles": 282973426620,
-      "TotalSize": 460512190456
+      "SizeOfInstalledFiles": 282973426628,
+      "TotalSize": 460512190464
     },
     "version": "1.8.4",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-09-20T13:09:40.431656Z",
+    "dateUpdated": "2026-12-24T22:56:51.1622577Z",
     "repositoryName": ""
   }
 ]
